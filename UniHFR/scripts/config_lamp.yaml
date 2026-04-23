@@ -1,0 +1,7 @@
+tasks:
+    0:
+        loss_weight: 1.0
+        gres_ratio: 1
+        task_name: DataBuilder_cross
+        root_path: <your project root> + UniHFR-data/data/LAMP-HQ/LAMP-HQ
+        train_file_path: <your project root> + UniHFR-data/data/LAMP-HQ/LAMP-HQ/Protocol/train/train.txt

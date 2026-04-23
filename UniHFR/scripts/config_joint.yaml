@@ -1,0 +1,31 @@
+tasks:
+
+  0:
+    loss_weight: 1.0
+    gres_ratio: 1      
+    task_name: DataBuilder_cross
+    root_path: <your project root> + UniHFR-data/data/UoM-SGFS_setA_processed
+    train_file_path: <your project root> + UniHFR-data/data/UoM-SGFS_setA_processed/train.txt
+
+  1:
+    loss_weight: 1.0
+    gres_ratio: 1      
+    task_name: DataBuilder_cross
+    root_path: <your project root> + UniHFR-data/data/LAMP-HQ/LAMP-HQ
+    train_file_path: <your project root> + UniHFR-data/data/LAMP-HQ/LAMP-HQ/Protocol/train/train.txt
+
+  2:
+    loss_weight: 1.0
+    gres_ratio: 1     
+    task_name: DataBuilder_cross
+    root_path: <your project root> + UniHFR-data/data/Composite-Sketch-databases
+    train_file_path: <your project root> + UniHFR-data/data/Composite-Sketch-databases/train.txt
+
+  3:
+    loss_weight: 1.0
+    gres_ratio: 1      
+    task_name: DataBuilder_cross
+    root_path: <your project root> + UniHFR-data/data/NIR-VIS-2.0
+    train_file_path: <your project root> + UniHFR-data/data/NIR-VIS-2.0/protocols/train.txt
+    
+
