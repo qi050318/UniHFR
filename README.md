@@ -8,7 +8,6 @@
 
 - **All-in-One Cross-Modal Framework:** A single, prompt-guided architecture handling multiple HFR tasks simultaneously.
 - **Cross-Modal Joint Training:** Engineered specifically for joint training across diverse face datasets using distributed data parallel.
-- **Unified Transformer Backbone:** Pure Transformer with dual-attention aligns cross-modal semantic features to capture discriminative identity across any modality.
 
 ## 🛠️ Installation
 ```
